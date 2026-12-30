@@ -1,0 +1,14 @@
+"""La lectura en español (ortografía moderna, puntuación nuestra) y en inglés, frase a frase. generar_textos.py comprueba que el español dice lo mismo que resultados/edicion.txt."""
+C = {
+"n.º 3": [
+("Esto va de veras. En Navarra, las provincias y Andalucía está todo listo. En Galicia se adelanta también.", "This is in earnest. In Navarre, the provinces and Andalusia everything is ready. In Galicia, too, progress is being made."),
+("Aquí cada día ganamos más terreno. Las distancias se van estrechando tanto que poco podrá detenerse el rompimiento.", "Here we gain more ground every day. The distances are narrowing so much that the outbreak can hardly be held back for long."),
+("Esperamos con ansia que a la llegada de Durana habrán Vms. enviado el dinero pedido y tomado disposición para armas en la frontera. Navarra y las provincias las necesitan.", "We are waiting anxiously, hoping that by the time Durana arrives you will have sent the money requested and made arrangements for weapons at the frontier. Navarre and the provinces need them."),
+("Nada sabemos de Pavía. Esto ha retrasado lo de Cataluña, *dade* (¿donde?), aunque hay elementos, no están orga[n]izados.", "We know nothing of Pavía. This has delayed the Catalan business, *where* (?), although there are people to work with, they are not organized."),
+("León, Vento, Istúriz y todos estamos de acuerdo para todo. Venga el dinero y obraremos. No he r[e]cib[i]do ninguna carta de Vms. Brook.", "León, Vento, Istúriz and all of us agree on everything. Let the money come and we shall act. I have received no letter from you. Brook.")],
+"7 de octubre": [
+("La no conformidad entre los generales sobre el momento en que convenía obrar aquí ha hecho que se haya frustrado el golpe hasta ahora.", "The lack of agreement among the generals about the right moment to act here has meant that the blow has so far come to nothing."),
+("León, Pezuela, Azpiroz querían obrar simultáneamente con las provincias. Concha y los demás querían obrar luego que se conociese el movimiento de otras partes.", "León, Pezuela and Azpiroz wanted to act at the same time as the provinces. Concha and the others wanted to act as soon as the rising elsewhere became known."),
+("Todos los generales están ocultos, pero en comunicación entre sí y con nosotr[o]s. Trab[a]jamos por dar el golpe, y se hará tan pronto como podamos.", "All the generals are in hiding, but in touch with one another and with us. We are working to strike the blow, and it will be done as soon as we can."),
+("Herrera y yo seguimos en nuestras casas, aunqu[e] amenazados. No desmaye[n] ustedes; nosotros, cada día más firmes. Brook. (7 8bre.)", "Herrera and I are still in our homes, although under threat. Do not lose heart; we grow firmer every day. Brook. (7 October.)"),
+("Están ya de acuerdo los generales y va a romperse.", "The generals are now agreed, and it is about to break out.")]}

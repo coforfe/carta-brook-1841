@@ -1,0 +1,43 @@
+{
+ "n.º 3": {
+  "numeros": 400,
+  "palabras": 67,
+  "limpias": 64,
+  "letras": 404,
+  "letras_limpias": 378,
+  "letras_dadas_por_la_clave": 401,
+  "por_ciento_letras_en_palabras_limpias": 93.6,
+  "por_ciento_palabras_limpias": 95.5,
+  "palabras_no_limpias": [
+   "orga[n]izados",
+   "ac<c>uerdo",
+   "r[e]cib[i]do"
+  ]
+ },
+ "7 de octubre": {
+  "numeros": 488,
+  "palabras": 101,
+  "limpias": 97,
+  "letras": 492,
+  "letras_limpias": 460,
+  "letras_dadas_por_la_clave": 488,
+  "por_ciento_letras_en_palabras_limpias": 93.5,
+  "por_ciento_palabras_limpias": 96.0,
+  "palabras_no_limpias": [
+   "nosotr[o]s",
+   "trab[a]jamos",
+   "aunqu⟨e⟩",
+   "desmaye[n]"
+  ]
+ },
+ "las dos": {
+  "numeros": 888,
+  "palabras": 168,
+  "limpias": 161,
+  "letras": 896,
+  "letras_limpias": 838,
+  "letras_dadas_por_la_clave": 889,
+  "por_ciento_letras_en_palabras_limpias": 93.5,
+  "por_ciento_palabras_limpias": 95.8
+ }
+}

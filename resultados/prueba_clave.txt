@@ -1,0 +1,5 @@
+Números copiados con su letra: 275; valores distintos usados: 90 de 163
+La clave da la misma letra: 272 (98.9 %)
+No coinciden (número, letra de la época, letra de la clave): 76 o i; 110 · v; 110 b v
+«·» es una letra que no se ve bien. «b» por «v» es ortografía: «escribiremos».
+Si la frase se corre un puesto: -2, 5.5 %, -1, 0.4 %, +1, 1.5 %, +2, 8.7 %
